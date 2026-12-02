@@ -26,7 +26,7 @@
   "wd": "So",
   "time": "19:00",
   "block": "Problem · Lösung",
-  "fmt": "Karussell (7 Folien)",
+  "fmt": "Karussell (6 Folien)",
   "chapter": "Problem · Lösung",
   "title": "Where did the social go?",
   "caption": "Social media. Where did the social go?\n\nYou open the app to check on a friend and close it an hour later having seen everyone but them. The feed has no bottom, and the app is free because your time is what's being sold.\n\ntxtme.social is a social network for the people you've met. No ads, no algorithm, no data sold. You connect by scanning each other's code, in person.\n\nMeet first. App second.",
@@ -41,11 +41,10 @@
    "prob_3",
    "prob_4",
    "prob_5",
-   "prob_6",
-   "prob_7"
+   "prob_6"
   ],
   "file": "02 2026-12-06 prob.jpg",
-  "imgtext": "SWIPE → · Social media. · Where did the social go? | OFFLINE · ADE WEEK 2025 | 01 · THE CHECK-IN · You open it to see what a friend is up to. · An hour later you’ve seen everyone except that friend. | OFFLINE · ADE WEEK 2025 | 02 · THE FEED · The feed has no bottom. · It’s built to keep you scrolling. Ads pay for every minute. · SPONSORED · SPONSORED · SPONSORED | 03 · THE OTHER WAY · txtme.social is a social network for people you’ve met. | 04 · HOW IT’S BUILT · txtme.social · No ads. · No algorithm. · No data sold. · You connect by scanning each other’s code, in person. · Meet first. App second. · Join the community · link in bio"
+  "imgtext": "SWIPE → · Social media. · Where did the social go? | OFFLINE · ADE WEEK 2025 · Last train, Amsterdam. | 01 · THE CHECK-IN · You open it to see what a friend is up to. · An hour later you’ve seen everyone except that friend. | 02 · THE OTHER WAY · txtme.social is a social network for people you’ve met. | 03 · THE FEED · The feed has no bottom. · It’s built to keep you scrolling. Ads pay for every minute. · SPONSORED · SPONSORED · SPONSORED | 04 · HOW IT’S BUILT · txtme.social · No ads. · No algorithm. · No data sold. · You connect by scanning each other’s code, in person. · Meet first. App second. · Join the community · link in bio"
  },
  {
   "n": 3,
